@@ -1,0 +1,5 @@
+Nombre;Tipo;Cargo;HT;Salario;HE;TPHE;Salud;Pension;ARL;Total a pagar
+Ana Torres;Administrativo;Administrativo;160;3200000;10;250000;138000;138000;18009;3174000
+Carlos Ruiz;Operativo;Conductor;160;6400000;0;0;320000;409600;26726;5643674
+Luisa Gomez;Operativo;Oficios Generales;100;4000000;0;0;200000;256000;8352;3535648
+Pedro Diaz;Operativo;Vigilancia;336;13440000;0;0;672000;860160;233856;11673984
